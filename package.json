@@ -10,11 +10,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/<your-github-name>/dsh-plugin-file-preview.git"
+    "url": "git+https://github.com/jdxisme/dsh-plugin-file-preview.git"
   },
-  "homepage": "https://github.com/<your-github-name>/dsh-plugin-file-preview#readme",
+  "homepage": "https://github.com/jdxisme/dsh-plugin-file-preview#readme",
   "bugs": {
-    "url": "https://github.com/<your-github-name>/dsh-plugin-file-preview/issues"
+    "url": "https://github.com/jdxisme/dsh-plugin-file-preview/issues"
   },
   "keywords": [
     "deepseek",
