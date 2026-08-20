@@ -1,0 +1,5 @@
+# dsh-plugin-file-preview bundle patch: 将本插件插入 profile 的 layer stack。
+# 行 id 必须与 Node 端导出的 cordis name 一致。
+- insert:
+    - id: file-preview
+      name: 'dsh-plugin-file-preview'
